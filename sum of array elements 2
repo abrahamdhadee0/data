@@ -1,0 +1,15 @@
+class Solution{	
+	public:
+    int sumo(vector<int>& nums,int n,int i){
+        if(i==n) return 0;
+        int sum=0;
+        sum+=sumo(nums,n,i+1)+nums[i];
+        return sum;
+    }
+		int arraySum(vector<int>& nums){
+			int n=nums.size();
+            int i=0;
+         int so= sumo(nums, n,i);
+         return so;
+		}
+};
